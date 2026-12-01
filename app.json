@@ -1,0 +1,22 @@
+{
+  "expo": {
+  "name": "Ritmo",
+  "slug": "ritmo",
+  "scheme": "ritmo",
+  "version": "1.0.0",
+  "orientation": "portrait",
+  "userInterfaceStyle": "light",
+  "newArchEnabled": true,
+  "ios": { "bundleIdentifier": "com.matheus.ritmo" },
+  "android": { "package": "com.matheus.ritmo" },
+  "plugins": [
+    "expo-router",
+    "expo-sqlite",
+    [
+      "expo-notifications",
+      { "color": "#5B4CF0" }
+    ]
+  ],
+  "experiments": { "typedRoutes": true }
+}
+}
